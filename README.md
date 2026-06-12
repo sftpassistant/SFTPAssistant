@@ -1,26 +1,51 @@
 # SFTPAssistant
-**Secure, automated file transfers for SFTP / cloud workflows**
-
+### The Secure, GUI-Configured SFTP & Amazon S3 Automation Utility for Windows & SSIS Pipelines.
 ---
+[![License: Subscription](https://img.shields.io/badge/License-7--Day%20Free%20Trial-blueviolet)](https://sftpassistant.lemonsqueezy.com/checkout)
+[![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue)](https://github.com/sftpassistant/SFTPAssistant)
+[![Framework: .NET 4.7.2](https://img.shields.io/badge/.NET-4.7.2-green)](https://github.com/sftpassistant/SFTPAssistant)
 
 ## Overview
+SQL Server Integration Services (SSIS) has a notorious, long-standing gap: **no native, secure SFTP or Amazon S3 task.** Database Administrators and ETL Developers are routinely forced to rely on complex C#/VB.NET Script Tasks, or clunky 'Execute Process Tasks' wrapping third-party command-line interfaces that randomly hang in production, swallow error codes, and expose plain-text credentials in package configurations.
 
-**SFTPAssistant** is a Windows desktop utility designed for **automated, unattended file transfer workflows**.  
-It is suitable for manual runs, **Task Scheduler**, and **SSIS** scenarios.
-
-SFTPAssistant uses **machine-locked licensing** with secure cryptographic validation.
+**SFTPAssistant** bridges this gap completely. It allows you to visually build, test, and save secure transfer tasks in a clean Windows UI, then execute them headlessly inside your automated data pipelines using a single, secure identifier.
 
 ---
 
-## System Requirements
+## 🚀 Why IT Professionals Choose SFTPAssistant
 
-- Windows 10 / Windows Server 2019 or later  
-- .NET Desktop Runtime  
-- Internet access (required only for license activation/validation)
+* **Powered by WinSCP:** SFTPAssistant leverages the industry-standard, battle-tested WinSCP core engine internally. You get enterprise-grade encryption, performance, and security protocol compliance out of the box, without having to write or maintain complex WinSCP script wrappers yourself.
+* **Multi-Protocol Support:** Seamlessly automate both **SFTP** and **Amazon S3** file transfers using a single, unified tool.
+* **Encrypted Credential Security:** Stop pasting plain-text passwords or secret keys into SSIS package variables or batch files. SFTPAssistant saves credentials securely and handles authentication (including SFTP .PPK key files) behind the scenes.
+* **Zero SSIS GAC Registration Required:** Runs cleanly as a standard executable via 'Execute Process Tasks'. No need to register complex server-level assemblies or buy bloated enterprise software suites.
+* **Headless Command-Line Execution:** Trigger tasks instantly using a single argument - the **Process Unique Key**. No messy syntax to pass at runtime.
+* **Production-Grade Error Handling:** Designed explicitly for automated environments like SQL Agent, SSIS, and Windows Task Scheduler. If a transfer fails, it fails transparently with dedicated log tracking.
 
 ---
 
-## Installation
+## 🛠 How It Integrates Into SSIS (Execute Process Task)
+
+Integrating **SFTPAssistant** into your ETL workflow takes less than two minutes:
+
+1. **Configure Visually:** Open the SFTPAssistant GUI, define your connection details (SFTP server, S3 bucket, local directories), test the connection, and assign a **Process Unique Key** (e.g., 'Daily_Sales_Upload').
+2. **Drop the Task:** Drag an **Execute Process Task** onto your SSIS Control Flow.
+3. **Set the Executable:** Point the `Executable` property to your installation path:  
+   `C:\Program Files\SFTPAssistant\SFTPAssistant.exe`
+4. **Pass the Key:** In the `Arguments` property, simply pass your quoted key:  
+   "Daily_Sales_Upload"
+
+That's it. Your SSIS package is now executing secure, bulletproof file transfers without a single line of custom script code.
+
+---
+
+## 💳 Licensing & 7-Day Free Trial
+
+SFTPAssistant is distributed as commercial software with a fully-functional **7-Day Free Trial** so you can build and validate your Proof of Concept (PoC) in your development environment completely risk-free.
+
+### How to Get Started:
+1. 👉 **[Click Here to Start Your 7-Day Free Trial via LemonSqueezy](https://sftpassistant.lemonsqueezy.com/checkout)** to receive your download link and trial license key.
+2. Install the application using the provided MSI installer.
+
 
 1. Download `SFTPAssistant-Setup.exe`
 2. Double-click the installer
@@ -154,3 +179,13 @@ Please include the licensing log when contacting support.
 - Designed for headless execution
 - No GUI license prompts
 - All licensing actions are logged
+
+---
+
+## System Requirements
+
+- Windows 10 / Windows Server 2019 or later  
+- .NET Desktop Runtime  
+- Internet access (required only for license activation/validation)
+
+
