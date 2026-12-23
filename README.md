@@ -1,7 +1,7 @@
 # SFTPAssistant
 ### The Secure, GUI-Configured SFTP & Amazon S3 Automation Utility for Windows & SSIS Pipelines.
 ---
-[![License: Subscription](https://img.shields.io/badge/License-7--Day%20Free%20Trial-blueviolet)](https://sftpassistant.lemonsqueezy.com/checkout)
+[![License: Subscription](https://img.shields.io/badge/License-7--Day%20Free%20Trial-blueviolet)](https://sftpassistant.lemonsqueezy.com/checkout/buy/ae739e98-ef36-416f-be97-f3830d883d60)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue)](https://github.com/sftpassistant/SFTPAssistant)
 [![Framework: .NET 4.7.2](https://img.shields.io/badge/.NET-4.7.2-green)](https://github.com/sftpassistant/SFTPAssistant)
 
@@ -43,7 +43,7 @@ That's it. Your SSIS package is now executing secure, bulletproof file transfers
 SFTPAssistant is distributed as commercial software with a fully-functional **7-Day Free Trial** so you can build and validate your Proof of Concept (PoC) in your development environment completely risk-free.
 
 ### How to Get Started:
-1. 👉 **[Click Here to Start Your 7-Day Free Trial via LemonSqueezy](https://sftpassistant.lemonsqueezy.com/checkout)** to receive your download link and trial license key.
+1. 👉 **[Click Here to Start Your 7-Day Free Trial via LemonSqueezy](https://sftpassistant.lemonsqueezy.com/checkout/buy/ae739e98-ef36-416f-be97-f3830d883d60)** to receive your download link and trial license key.
 2. Install the application using the provided MSI installer.
 
 
